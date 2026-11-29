@@ -1,1 +1,5 @@
--e ".idea/\n*.iml\ntarget/\nbuild/\n.DS_Store" 
+.idea/
+*.iml
+target/
+build/
+.DS_Store
